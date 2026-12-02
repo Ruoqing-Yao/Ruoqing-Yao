@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ruoqing Yao — Academic Website" />
+  <title>Ruoqing Yao</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fdfcfe;
+      --ink: #292331;
+      --muted: #655d70;
+      --rule: #ded8e6;
+      --tint: #faf7ff;
+      --link: #5b21b6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #17131f;
+        --ink: #f2eef8;
+        --muted: #c1b8cc;
+        --rule: #41394d;
+        --tint: #21192d;
+        --link: #c4a8ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.65 system-ui, sans-serif; }
+    .wrap, nav { width: min(54rem, 90%); margin-inline: auto; }
+    header { border-top: 3px solid var(--link); border-bottom: 1px solid var(--rule); }
+    nav { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; padding: 1rem 0; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .875rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    h1, h2 { font-family: "Iowan Old Style", Georgia, serif; font-weight: 500; line-height: 1.12; }
+    h1 { margin: 0; font-size: clamp(2.7rem, 7vw, 4.1rem); letter-spacing: -.045em; }
+    h2 { margin: 0 0 1.4rem; font-size: 2rem; }
+    section { padding: 2.7rem 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
+    #about { background: var(--tint); padding-block: clamp(2rem, 6vw, 4.6rem); }
+    .about { display: grid; grid-template-columns: minmax(0, 1fr) 11rem; gap: 3rem; align-items: center; }
+    figure { margin: 0; }
+    .headshot { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: .3rem; }
+    figcaption { font-size: .72rem; color: var(--muted); margin-top: .35rem; }
+    .affiliation { color: var(--link); font-weight: 550; margin: .65rem 0 1.25rem; }
+    p { margin: .7rem 0; }
+    #research p { max-width: 74ch; }
+    .year-group { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; padding: .95rem 0; border-top: 1px solid var(--rule); }
+    .year-group h3 { margin: .15rem 0; color: var(--link); font-size: .87rem; font-variant-numeric: tabular-nums; }
+    .year-group p { margin: 0; }
+    .year-group p + p { margin-top: .85rem; }
+    .citation-pdf { display: inline-block; border: 1px solid var(--rule); border-radius: .25em; padding: 0 .35em; font: 600 .75em/1.35 system-ui, sans-serif; text-decoration: none; color: var(--link); }
+    .citation-pdf:hover { background: var(--tint); }
+    footer { padding: 2rem 0; font-size: .85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .about { grid-template-columns: 1fr; gap: 1rem; }
+      figure { width: 8.5rem; }
+      section { padding: 2rem 0; }
+      .year-group { grid-template-columns: 1fr; gap: .25rem; }
+      nav { gap: .25rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Primary">
+
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#posters">Posters</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+        <a href="#other">Other</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      
+      <div class="about wrap">
+        <div>
+          <h1>Ruoqing Yao</h1>
+          <p class="affiliation">Ph.D. candidate in Linguistics · UC Santa Cruz</p>
+          <p>I’m Ruoqing Yao (<span lang="zh">姚若轻</span>), a fourth-year Ph.D. candidate in the Linguistics Department at UC Santa Cruz. I’m originally from Beijing and received my B.S. in Computer Science and Linguistics from William &amp; Mary in 2023.</p>
+        </div>
+        <figure>
+          <img src="headshot2.jpg" alt="Ruoqing Yao" class="headshot">
+          <figcaption>Photo by Jungu Kang</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap" id="research">
+      <h2>Research</h2>
+      <p>I work on psycholinguistics and computational linguistics. My main research interest is how humans and LLMs process dependencies in languages, such as filler-gap dependency, subject-verb agreement, etc. My primary advisor is
+        <a href="https://people.ucsc.edu/~mwagers/" target="_blank" rel="noopener">Matt Wagers</a>.
+      </p>
+      <p>
+        At the moment I'm exploring the representation of filler-gap dependency in LLMs, especially in the attention mechanism. This work has been primarily advised by <a href="https://people.ucsc.edu/~panand/" target="_blank" rel="noopener">Pranav Anand</a>.
+        I'm also working on the effect of intervening clausal boundaries in processing filler-gap dependencies. In the past, I've worked on the ambiguity advantage effect (QP1 and undergraduate thesis) and the satiation effect of island-violating sentences (CSLI summer project). I've worked with the Transient-Binding Model (Keshev et al., 2025) on item representation in memory, collaborating with <a href="https://mjkogan.github.io/index.html" target="_blank" rel="noopener">Matthew Kogan</a>.
+      </p>
+    </section>
+
+    <section class="wrap" id="publications">
+      <h2>Publications</h2>
+      <div class="year-group">
+        <h3>2026</h3>
+        <div>
+      <p>
+        <strong>Yao, R.</strong>, & Anand, P. Probing the Attention Representation of Filler-Gap Dependency in Transformers. In Proceedings of the Society for Computation in Linguistics 2026 (pp. 258-261). <a class="citation-pdf" href="https://aclanthology.org/2026.scil-main.23.pdf" target="_blank" rel="noopener" aria-label="Open 2026 SCiL paper PDF">PDF</a>
+      </p>
+        </div>
+      </div>
+      <div class="year-group">
+        <h3>2025</h3>
+        <div>
+      <p><strong>Yao, R.</strong>, Wagers, M. Who and when gets the race? Two processing routes for the advantages and penalties of pronominal ambiguity resolution. Proceedings of the 44th Annual Conference of the Cognitive Science Society. San Francisco, USA: Cognitive Science Society. <a class="citation-pdf" href="https://escholarship.org/content/qt30m3f2mr/qt30m3f2mr.pdf" target="_blank" rel="noopener" aria-label="Open 2025 CogSci paper PDF">PDF</a></p>
+        </div>
+      </div>
+      <div class="year-group">
+        <h3>2023</h3>
+        <div>
+      <p><strong>Yao, R.</strong>, Referential resolution for resumptive pronouns in island-violating sentences. William & Mary Undergraduate Honors Thesis. Williamsburg, VA. <a class="citation-pdf" href="RYao_Thesis.pdf" target="_blank" rel="noopener" aria-label="Open undergraduate thesis PDF">PDF</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="presentations">
+      <h2>Oral Presentations</h2>
+
+      <div class="year-group">
+        <h3>2026</h3>
+        <div>
+      <p>
+        <strong>Yao, R.</strong>, Anand, P. Probing the Attention Representation of Filler-Gap Dependency in Transformers. Society of Computation in Linguistics, Workshop at The 64th Annual Meeting of the Association for Computational Linguistics. San Diego, CA. July 3-4, 2026
+      </p>
+      <p> 
+        Kogan, M, Borra, A., <strong>Yao, R.</strong>, Wagers, M., Syntactic positional similarity modulates interference for thematic and agreement dependencies. Long Talk at the Conference on Human Sentence Processing (HSP) 39, MIT. March 2026.
+      </p>
+        </div>
+      </div>
+
+      <div class="year-group">
+        <h3>2025</h3>
+        <div>
+      <p> 
+        Kogan, M*, <strong>Yao, R.</strong>*, Modeling interference with distributed representations of lexical, morphological, and positional information. Short Talk at the Bay Area Language Processing Interest Group (BAyLI), University of California, Santa Cruz, CA. October 10.
+      </p>
+        </div>
+      </div>
+      
+
+      <div class="year-group">
+        <h3>2024</h3>
+        <div>
+      <p><strong>Yao, R.</strong>, Lu, J., Degen, J. Perceived interpretability predicts satiability for CNPC islands but not WH islands. California Meeting on Psycholinguistics. Stanford University, Stanford, CA. January 14.</p>
+      <p><strong>Yao, R.</strong>, Hogoboom, A. Resumptive Pronouns in Islands Show Confusability Advantage Effect. 2024 Linguistics Society of America Annual Meeting. New York City, NY. January 7.</p>
+        </div>
+      </div>
+
+      <div class="year-group">
+        <h3>2023</h3>
+        <div>
+      <p><strong>Yao, R.</strong> The Processing of Resumptive Pronouns in Islands. Graduate and Honors Research Symposium. William & Mary, Williamsburg, VA. March 30.</p>
+        </div>
+      </div>
+
+      </section>
+    <section class="wrap" id="posters">
+      <h2>Posters</h2>
+      <div class="year-group">
+        <h3>2026</h3>
+        <div>
+      <p>
+        <strong>Yao, R.</strong>, Anand, P., France, A., Hauseman, H., Wagers, M.,  Reynaga, J. Analyzing the quality of LLM-assisted summary writing. Poster at the 67th Psychonomics Society Annual Meeting. San Diego, CA. November 19-22 <a class="citation-pdf" href="https://drive.google.com/file/d/1poJouVLV7XNrCvCgsBNrLBu9DSJw471o/view?usp=drive_link" target="_blank" rel="noopener" aria-label="Open poster PDF">PDF</a>
+      </p>
+      <p>
+        Reynaga, J., Anand, P., France, A., Hauseman, H., Wagers, M.,  <strong>Yao, R.</strong> LLM-Assisted Writing and Students’ Perceptions of AI Support. Poster at the 67th Psychonomics Society Annual Meeting. San Diego, CA. November 19-22.
+      </p>
+        </div>
+      </div>
+      <div class="year-group">
+        <h3>2025</h3>
+        <div>
+      <p><strong>Yao, R.</strong>, Wagers, M. Who and when gets the race? Two processing routes for the advantages and penalties of pronominal ambiguity resolution. Poster at The 47th Annual Meeting of the Cognitive Science Society, San Francisco, CA. July 30-Aug 2.</p>
+      <p><strong>Yao, R.</strong>, Wagers, M. Who Gets to Race? The Effect of Initial Bias on Pronominal Ambiguity Advantage. Poster at the 38th Annual Conference on Human Sentence Processing. University of Maryland, College Park, MD. March 27–29. <a class="citation-pdf" href="hsp-2025.pdf" target="_blank" rel="noopener" aria-label="Open 2025 HSP poster PDF">PDF</a></p>
+        </div>
+      </div>
+      <div class="year-group">
+        <h3>2022</h3>
+        <div>
+      <p>Parker, D., Glauser, C., Rust, G., Wright, N., <strong>Yao, R.</strong> Antecedent reactivation leads to faster retrieval: Evidence from ellipsis. Poster at the 35th Annual Conference on Human Sentence Processing. University of California, Santa Cruz, CA. March 24–26.</p>
+      <p><strong>Yao, R.</strong> Satiability and Interpretability. Poster at the W&M 2022 Fall Undergraduate Research Symposium. William & Mary, Williamsburg, VA. September 30.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="cv">
+      <h2>Curriculum Vitae</h2>
+      <p>Ruoqing Yao’s CV <a class="citation-pdf" href="CV.pdf" target="_blank" rel="noopener" aria-label="Open CV PDF">PDF</a></p>
+    </section>
+
+    <section class="wrap" id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: ryao10 [at] ucsc [dot] edu</li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/ruoqing-yao-8161121a2/" target="_blank" rel="noopener">Ruoqing Yao</a></li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="other">
+      <h2>Other</h2>
+      <div class="about">
+        <div>
+          <p>I play table tennis. I am a member of <a href="https://www.instagram.com/ucscttc?igsh=NTc4MTIwNjQ2YQ==" target="_blank">UCSC Table Tennis Club</a> and was the Team Captain in the 25-26 season. I previously served as the President of William & Mary Club Table Tennis between 2021-2023. You can often find me playing at the table tennis area in East Field Gym with the club.</p>
+      
+      
+        <p>IPA for my name: [jɑ̌ʊ35 ɻû̯ɔ51 t͡ɕʰíŋ55]</p>
+        </div>
+        <figure>
+          <img src="tt.jpg" alt="Ruoqing Yao playing table tennis" class="headshot">
+          <figcaption>Photo by Gan Shen</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; <span id="year"></span> Ruoqing Yao</div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
